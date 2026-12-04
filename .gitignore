@@ -1,0 +1,32 @@
+# Godot 4
+.godot/
+/android/
+*.translation
+export_presets.cfg
+export_credentials.cfg
+
+# Godot mono / .NET
+.mono/
+data_*/
+mono_crash.*.json
+bin/
+obj/
+*.user
+*.suo
+*.userprefs
+.vs/
+
+# Builds
+/build/
+/export/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.swp
+
+# Agent scratch
+agent/scratchpad/*
+!agent/scratchpad/.gitkeep
